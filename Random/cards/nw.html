@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Love Cards</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: antiquewhite;
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: rgb(182, 65, 26);
+      padding: 1em;
+    }
+
+    h1 {
+      font-style: italic;
+      font-size: 6vw;
+    }
+
+    h2 {
+      font-size: 5vw;
+      margin-top: 2em;
+    }
+
+    #main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 1em;
+      padding: 1em;
+      min-height: 60vh;
+    }
+
+    .card {
+      width: 70vw;
+      max-width: 250px;
+      aspect-ratio: 2 / 3;
+      background-color: aquamarine;
+      border-radius: 15%;
+      border: 1.5px solid salmon;
+      overflow: hidden;
+      transition: transform 0.3s ease, z-index 0.3s ease;
+      position: relative;
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      z-index: 10;
+    }
+
+    /* Larger screens - overlap cards for effect */
+    @media (min-width: 768px) {
+      #main {
+        position: relative;
+        height: 100vh;
+        padding: 0;
+      }
+
+      .card {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+
+      #card1 {
+        z-index: 4;
+        transform: translate(-50%, -50%);
+      }
+
+      #card2 {
+        z-index: 3;
+        transform: translate(-50%, -50%) rotate(-7deg);
+      }
+
+      #card3 {
+        z-index: 2;
+        transform: translate(-50%, -50%) rotate(-14deg);
+      }
+
+      #card4 {
+        z-index: 1;
+        transform: translate(-50%, -50%) rotate(-21deg);
+      }
+
+      .card:hover {
+        z-index: 10;
+        transform: translate(-50%, -50%) scale(1.1);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1><i>I don’t need the whole world to love me — just one person. And right now, I think that person is you 🫂💖</i></h1>
+
+  <div id="main">
+    <div id="card1" class="card">
+      <img src="photo3.jpeg" alt="Photo 1">
+    </div>
+    <div id="card2" class="card">
+      <img src="photo4.jpeg" alt="Photo 2">
+    </div>
+    <div id="card3" class="card">
+      <img src="photo5.jpeg" alt="Photo 3">
+    </div>
+    <div id="card4" class="card">
+      <img src="photo19.jpeg" alt="Photo 4">
+    </div>
+  </div>
+
+  <h2><b><i>I loveeeee youuuuu 💕😘</i></b></h2>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards</title>
+    <style>
+        * {
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        html, body {
+            height: 100%;
+            width: 100%;
+            background-color: antiquewhite;
+        }
+        #main {
+            height: 100%;
+            width: 100%;
+        }
+        .card {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            height: 350px;
+            width: 250px;
+            background-color: aquamarine;
+            border-radius: 15%;
+            border: 1.5px solid salmon;
+            overflow: hidden;
+        }
+        #card1 {
+            z-index: 4;
+            transform: translate(-50%, -50%);
+            background-color: rgb(153, 4, 26);
+        }
+        #card2 {
+            z-index: 3;
+            transform: translate(-50%, -50%) rotate(-7deg);
+            background-color: blueviolet;
+        }
+        #card3 {
+            z-index: 2;
+            transform: translate(-50%, -50%) rotate(-14deg);
+            background-color: chocolate;
+        }
+        #card4 {
+            z-index: 1;
+            transform: translate(-50%, -50%) rotate(-21deg);
+            background-color: darkseagreen;
+        }
+        img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+        #card2:hover,
+        #card3:hover,
+        #card4:hover {
+            z-index: 10;
+        }
+        h1 {
+            justify-content: center;
+            text-align: center;
+            padding-top: 35px;
+            color: rgb(182, 65, 26);
+            font-style: oblique;
+        }
+        h2 {
+            justify-content: center;
+            text-align: center;
+            margin-bottom: 60%;
+            font-size: xx-large;
+            color: rgb(182, 65, 26);
+        }
+    </style>
+</head>
+<body>
+    <i>
+        <h1>I don’t need the whole world to love me — just one person. And right now, I think that person is you 🫂💖</h1>
+    </i>
+
+    <div id="main">
+        <div id="card1" class="card">
+            <img src="photo3.jpeg" alt="Photo 1">
+        </div>
+        <div id="card2" class="card">
+            <img src="photo4.jpeg" alt="Photo 2">
+        </div>
+        <div id="card3" class="card">
+            <img src="photo5.jpeg" alt="Photo 3">
+        </div>
+        <div id="card4" class="card">
+            <img src="photo19.jpeg" alt="Photo 4">
+        </div>
+    </div>
+
+    <i>
+        <b>
+            <h2>I loveeeee youuuuu 💕😘</h2>
+        </b>
+    </i>
+</body>
+</html>

@@ -1,0 +1,42 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+html,body{
+    background-color: lightpink;
+    
+}
+   .heart {
+    justify-items: center;
+    justify-content: center;
+  width: 100px;
+  height: 90px;
+  position: relative;
+  background: red;
+  transform: rotate(-45deg);
+  margin: 50px;
+  
+}
+
+.heart::before,
+.heart::after {
+  content: "ssv";
+  width: 100px;
+  height: 90px;
+  position: absolute;
+  background: red;
+  border-radius: 50%;
+}
+
+.heart::before {
+  top: -50px;
+  left: 0;
+}
+
+.heart::after {
+  left: 50px;
+  top: 0;
+}
+
+
+
